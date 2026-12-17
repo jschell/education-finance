@@ -1,4 +1,10 @@
 # Start here: project continuity
+## 2026-12-16: PWA and Wasm planning PR
+
+User requested an implementation-plan PR. Branch `docs/pwa-wasm-implementation-plan` starts at main `0322e92ae96c7a41aa6e219df584cf3a5955ef7a`; plan commit `79d600d7d440249a4ec44006619d8cb8e052e835` adds [the staged plan](pwa-wasm-implementation-plan.md). Follow-up documentation links and this handoff are on the same branch; the PR head is authoritative for the final documentation commit.
+
+Verified: every relative link in the new plan resolves against the exact base repository tree. This is documentation only; site/, model, schema, defaults and retained research evidence are untouched. Local npm checks could not be run because repository cloning failed TLS certificate validation; do not weaken certificate verification. PR CI results must be read separately before claiming acceptance. Implementation and physical-device benchmarks remain pending. Next action: freeze P0 synthetic workloads and baseline protocol; inventory all P1 offline dependencies. This workstream does not supersede or rerun failed scientific studies.
+
 
 Updated **2026-11-18, America/Los_Angeles**. This is a repository-grounded handoff. Update it at meaningful checkpoints; conversations are not the project record.
 

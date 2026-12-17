@@ -168,3 +168,7 @@ No recurring job is currently enabled or required. More schools or simulated pla
 
 Physical iOS Safari export/import, persistence, example restoration and recovery need device verification. Household allocation optimization, transfer/year-specific education schedules, restricted account modeling and reusable template management are separate product scope; the existing fixed-share proposal is not an optimizer. Update partly stale architecture/roadmap prose against current code before using it as an implementation specification. Prioritize this work explicitly rather than allowing old milestone lists to displace the active calibration release.
 
+
+## Proposed product workstream: offline PWA and Wasm
+
+The [implementation plan](pwa-wasm-implementation-plan.md) is a separately requested documentation deliverable. Begin with a frozen synthetic performance baseline and an inventory of complete offline dependencies; deliver PWA support independently, optimize JavaScript, then evaluate a bounded Wasm batch kernel. Adoption requires numerical equivalence and physical-device evidence against optimized JavaScript. This adds no production behavior and does not restart the completed research program or activate a candidate.
