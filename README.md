@@ -1,4 +1,6 @@
 # Education Finance
+[Offline PWA and Wasm implementation plan](docs/pwa-wasm-implementation-plan.md): staged offline delivery, performance baselines and conditional numerical acceleration.
+
 
 A static, browser-local college funding planner. **App v0.15.0 · model college-funding-12.0.0 · schema 5 · MIT license.**
 
